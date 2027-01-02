@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="obsidian_black">#FF050507</color>
+    <color name="royal_charcoal">#FF101014</color>
+    <color name="royal_gold">#FFD4AF37</color>
+    <color name="champagne_gold">#FFF0D37A</color>
+    <color name="antique_gold">#FFB89128</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

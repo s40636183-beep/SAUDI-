@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">SAUDI ISLAMIK</string>
+    <string name="brand_english">SAUDI ISLAMIK</string>
+    <string name="brand_arabic">سعودي إسلامك</string>
+    <string name="brand_creator_ar">تصميم وتطوير: حامد السعودي</string>
+    <string name="brand_creator_en">Designed &amp; Developed by Hamed Al Saudi</string>
+    <string name="splash_salawat">صلِّ على النبي ﷺ</string>
+    <string name="notification_channel_prayer_name">مواقيت الصلاة والأذان</string>
+    <string name="notification_channel_prayer_desc">تنبيهات دخول وقت الصلاة والأذان والتذكيرات اليومية</string>
+    <string name="notification_channel_azkar_name">الأذكار اليومية</string>
+    <string name="notification_channel_azkar_desc">تذكير أذكار الصباح والمساء</string>
+    <string name="cd_app_logo">شعار تطبيق سعودي إسلامك</string>
+    <string name="cd_qibla_compass">بوصلة تحديد اتجاه القبلة</string>
+</resources>

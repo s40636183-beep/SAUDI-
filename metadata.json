@@ -1,0 +1,6 @@
+{
+  "name": "SAUDI ISLAMIK",
+  "description": "Royal black and gold Islamic companion featuring the full Quran, 15 reciters, prayer times, Adhan alerts, Qibla compass, tasbih, azkar, hadith, stories of the prophets, prayer tracker, and Hijri calendar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
